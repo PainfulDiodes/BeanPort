@@ -95,7 +95,8 @@
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U2"
 			(at 3.81 1.9812 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "fb6299bf-9a0a-467e-a23c-4815868eec5c")
 			(effects
 				(font
@@ -532,7 +533,8 @@
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C1"
 			(at 1.25 -2.5 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6061f4d5-71e4-4bc5-b4a4-f13cb5125807")
 			(effects
 				(font
@@ -700,7 +702,8 @@
 		(tags "Resistor Axial_DIN0204 series Axial Horizontal pin pitch 7.62mm 0.167W length 3.6mm diameter 1.6mm")
 		(property "Reference" "R1"
 			(at 3.81 0 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "fb43f772-29f7-4672-aeaa-83bf4ecd816d")
 			(effects
 				(font
@@ -879,7 +882,8 @@
 		(tags "C Disc series Radial pin pitch 2.50mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C2"
 			(at 1.25 -2.5 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6518a0cb-5379-412c-bfb5-ba4dc6868da9")
 			(effects
 				(font
@@ -6368,7 +6372,8 @@
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U1"
 			(at 3.7846 9.0878 0)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "88447650-0494-4cfa-ba3a-62a9356d4f0a")
 			(effects
 				(font
@@ -6805,7 +6810,8 @@
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "JP1"
 			(at -0.2794 6.4058 90)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f165f99d-d048-481d-bffe-233fb428efcd")
 			(effects
 				(font
@@ -9536,7 +9542,8 @@
 		(tags "Through hole socket strip THT 1x02 2.54mm single row")
 		(property "Reference" "J3"
 			(at 0.1524 -4.7244 0)
-			(layer "B.Fab")
+			(layer "B.SilkS")
+			(hide yes)
 			(uuid "8d832891-8710-477b-99f3-67da2485fd56")
 			(effects
 				(font
