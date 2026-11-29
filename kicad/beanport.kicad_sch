@@ -2659,7 +2659,7 @@
 		(uuid "c81a3bb5-0a2e-404c-888b-ed73b02ac49c")
 	)
 	(junction
-		(at 15.24 21.59)
+		(at 20.32 15.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2b0c78ce-3eaf-4aa3-8ac7-2786101328a7")
@@ -2675,6 +2675,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e5b5afb-0b9f-4884-8693-2df476a9bf60")
+	)
+	(junction
+		(at 21.59 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fad08bc-63f9-4ebc-948d-7b0f3d0bbea4")
 	)
 	(junction
 		(at 25.4 102.87)
@@ -3250,6 +3256,16 @@
 	)
 	(wire
 		(pts
+			(xy 21.59 21.59) (xy 21.59 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "608aa829-f9ae-419a-ae33-f2c13de56c56")
+	)
+	(wire
+		(pts
 			(xy 34.29 78.74) (xy 49.53 78.74)
 		)
 		(stroke
@@ -3360,7 +3376,7 @@
 	)
 	(wire
 		(pts
-			(xy 10.16 21.59) (xy 15.24 21.59)
+			(xy 15.24 15.24) (xy 20.32 15.24)
 		)
 		(stroke
 			(width 0)
@@ -3387,6 +3403,16 @@
 			(type default)
 		)
 		(uuid "7b72c6c8-287f-4e2b-a8ce-fbd05b268d75")
+	)
+	(wire
+		(pts
+			(xy 16.51 21.59) (xy 21.59 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dce2b01-901b-4c92-a3ed-21d7b9c4b620")
 	)
 	(wire
 		(pts
@@ -3450,7 +3476,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 21.59) (xy 15.24 24.13)
+			(xy 20.32 15.24) (xy 20.32 17.78)
 		)
 		(stroke
 			(width 0)
@@ -3769,7 +3795,7 @@
 		(uuid "f4ea1ffa-ea00-4af5-bb45-214df9e3fb4c")
 	)
 	(label "GND"
-		(at 10.16 21.59 0)
+		(at 15.24 15.24 0)
 		(effects
 			(font
 				(size 1.0668 1.0668)
@@ -3859,7 +3885,7 @@
 		(uuid "14855624-c87a-4a0d-9283-3a3c449c10fb")
 	)
 	(label "VBUS"
-		(at 24.13 10.16 180)
+		(at 20.32 7.62 180)
 		(effects
 			(font
 				(size 1.0668 1.0668)
@@ -3939,7 +3965,7 @@
 		(uuid "57ae36f7-2d12-4a3c-93a7-160e837f3410")
 	)
 	(label "+5v"
-		(at 34.29 10.16 0)
+		(at 30.48 7.62 0)
 		(effects
 			(font
 				(size 1.0668 1.0668)
@@ -4057,6 +4083,16 @@
 			(justify left bottom)
 		)
 		(uuid "8f3d6e33-fe61-4b57-9fc2-0c1185d9ece9")
+	)
+	(label "GND"
+		(at 16.51 21.59 0)
+		(effects
+			(font
+				(size 1.0668 1.0668)
+			)
+			(justify left bottom)
+		)
+		(uuid "918a4523-ca25-4741-8dbd-8d72cf391343")
 	)
 	(label "GND"
 		(at 85.09 55.88 0)
@@ -4704,7 +4740,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 20.32 21.59 0)
+		(at 25.4 15.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4715,7 +4751,7 @@
 		(fields_autoplaced yes)
 		(uuid "752f785a-286b-469b-ab1b-3898f8a34a2b")
 		(property "Reference" "J3"
-			(at 21.59 21.5899 0)
+			(at 26.67 15.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4726,7 +4762,7 @@
 			)
 		)
 		(property "Value" "Anchor Ground"
-			(at 21.59 24.1299 0)
+			(at 26.67 17.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4737,7 +4773,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
-			(at 20.32 21.59 0)
+			(at 25.4 15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4748,7 +4784,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.32 21.59 0)
+			(at 25.4 15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4759,7 +4795,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 20.32 21.59 0)
+			(at 25.4 15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5120,7 +5156,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_2_Open")
-		(at 29.21 10.16 0)
+		(at 25.4 7.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5130,7 +5166,7 @@
 		(dnp no)
 		(uuid "a10cd4b2-5175-4dd4-9544-e9c70a71e5e6")
 		(property "Reference" "JP1"
-			(at 29.21 6.35 0)
+			(at 25.4 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5140,7 +5176,7 @@
 			)
 		)
 		(property "Value" "USB 5V"
-			(at 29.21 12.954 0)
+			(at 25.4 10.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5150,7 +5186,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 29.21 10.16 0)
+			(at 25.4 7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5161,7 +5197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 10.16 0)
+			(at 25.4 7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5172,7 +5208,7 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, open"
-			(at 29.21 10.16 0)
+			(at 25.4 7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,6 +5228,88 @@
 			(project "beanport"
 				(path "/21a34662-80d2-4846-95a7-3b568b6a5490"
 					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 26.67 21.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a1faac2f-b08e-4400-8bd6-8617ec18aa11")
+		(property "Reference" "J4"
+			(at 27.94 21.5899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Anchor Ground"
+			(at 27.94 24.1299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+			(at 26.67 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 26.67 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1b4a355e-7098-442d-8c8c-12c5931e6900")
+		)
+		(pin "1"
+			(uuid "6e189b05-6317-41c1-98a6-46a43e390df3")
+		)
+		(instances
+			(project "beanport"
+				(path "/21a34662-80d2-4846-95a7-3b568b6a5490"
+					(reference "J4")
 					(unit 1)
 				)
 			)
