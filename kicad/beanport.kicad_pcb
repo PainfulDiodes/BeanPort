@@ -695,7 +695,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4ec97ed6-2552-4550-80db-239ebedeb52d")
-		(at 193.4718 68.8086 -90)
+		(at 166.9542 68.3768 90)
 		(descr "Resistor, Axial_DIN0204 series, Axial, Horizontal, pin pitch=7.62mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0204 series Axial Horizontal pin pitch 7.62mm 0.167W length 3.6mm diameter 1.6mm")
 		(property "Reference" "R1"
@@ -755,16 +755,6 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 0.94 0)
-			(end 1.89 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "865844b4-cce7-43cb-8b90-8de094437ed7")
-		)
-		(fp_line
 			(start 6.68 0)
 			(end 5.73 0)
 			(stroke
@@ -773,6 +763,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "1af5cd03-9bf5-44c0-b6eb-11b5b273bdf6")
+		)
+		(fp_line
+			(start 0.94 0)
+			(end 1.89 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "865844b4-cce7-43cb-8b90-8de094437ed7")
 		)
 		(fp_rect
 			(start 1.89 -0.92)
@@ -797,16 +797,6 @@
 			(uuid "c6369905-6b73-4c0e-91f6-e7bf12f78d1d")
 		)
 		(fp_line
-			(start 0 0)
-			(end 2.01 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "444cb9b7-de84-4a1b-b724-1772b43f20ea")
-		)
-		(fp_line
 			(start 7.62 0)
 			(end 5.61 0)
 			(stroke
@@ -815,6 +805,16 @@
 			)
 			(layer "F.Fab")
 			(uuid "c892cd11-6800-4921-b12f-9fc635f27280")
+		)
+		(fp_line
+			(start 0 0)
+			(end 2.01 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "444cb9b7-de84-4a1b-b724-1772b43f20ea")
 		)
 		(fp_rect
 			(start 2.01 -0.8)
@@ -839,7 +839,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0 270)
+			(at 0 0 90)
 			(size 1.4 1.4)
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
@@ -849,7 +849,7 @@
 			(uuid "4338a1b8-b8b0-4949-8e5d-be84b7a2812f")
 		)
 		(pad "2" thru_hole circle
-			(at 7.62 0 270)
+			(at 7.62 0 90)
 			(size 1.4 1.4)
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
@@ -6800,7 +6800,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "bb32d423-1e1c-4f84-b7ae-9d39644bc231")
-		(at 193.9544 88.4378)
+		(at 193.7258 64.9428)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "JP1"
