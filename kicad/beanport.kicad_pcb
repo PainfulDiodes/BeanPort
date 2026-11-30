@@ -6842,7 +6842,7 @@
 				)
 			)
 		)
-		(property "Description" "Jumper, 2-pole, open"
+		(property "Description" "Jumper, 2-pole, open, 2.54mm pin header with shunt (copy of KiCad Jumper:Jumper_2_Open)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6853,7 +6853,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge*")
+		(property ki_fp_filters "Jumper* TestPoint*2Pads* TestPoint*Bridge* PinHeader*1x02*")
 		(path "/a10cd4b2-5175-4dd4-9544-e9c70a71e5e6")
 		(sheetname "/")
 		(sheetfile "beanport.kicad_sch")
