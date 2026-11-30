@@ -7032,11 +7032,11 @@
 			)
 		)
 	)
-	(footprint "Module:RaspberryPi_Pico_Common_THT"
+	(footprint "painfuldiodes:RaspberryPi_Pico_Common_THT_Antenna_Cutout"
 		(layer "F.Cu")
 		(uuid "d434a54e-8b60-4cf9-8cc1-2ed4e47ce5cb")
 		(at 171.1198 55.2704)
-		(descr "Raspberry Pi Pico common (Pico & Pico W) through-hole footprint, supports Raspberry Pi Pico 2, default socketed model has height of 8.51mm, https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf")
+		(descr "Copy of KiCad Module:RaspberryPi_Pico_Common_THT, for a board with a cutout under the Pico W antenna. Raspberry Pi Pico common (Pico & Pico W) through-hole footprint, supports Raspberry Pi Pico 2, default socketed model has height of 8.51mm, https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf")
 		(tags "module usb pcb antenna")
 		(property "Reference" "A1"
 			(at 6 36 0)
@@ -7063,7 +7063,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf"
 			(at 8.89 24.13 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7075,7 +7075,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Versatile and inexpensive microcontroller module powered by RP2040 dual-core Arm Cortex-M0+ processor up to 133 MHz, 264kB SRAM, 2MB QSPI flash; also supports Raspberry Pi Pico 2"
 			(at 8.89 24.13 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7091,6 +7091,15 @@
 		(path "/c9ec568f-06af-4a37-9d97-73af5f2de3a2")
 		(sheetname "/")
 		(sheetfile "beanport.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "30" "37" "1" "2" "4" "5" "6" "7" "9" "10" "11" "12" "14" "15"
+					"16" "17" "19" "20" "39" "40" "18" "23" "28" "13" "8" "38" "3" "36"
+					"21" "22" "24" "25" "26" "27" "29" "35" "31" "32" "34" "33"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8366,7 +8375,7 @@
 			)
 		)
 		(group ""
-			(uuid "dd4023ba-38df-408b-8b8f-776f5b04b877")
+			(uuid "5b41840d-6780-4749-b149-c9d3990dd6ac")
 			(members "0b13634b-1795-40e4-8d42-e9ec48584ca9" "0be72715-38a2-4629-832c-068c63898be5"
 				"2bbe7ae3-6769-43d1-816c-5da64222124e" "2d102800-7ac1-4b8b-b424-c74078901851"
 				"47b5e88b-60c3-42ae-ab8f-678f896ff0ef" "4b264526-c62c-4179-9d4a-f5d30c0f3a96"
@@ -9896,6 +9905,29 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "34c822db-6cba-431b-8510-8217980d04ae")
+	)
+	(gr_text "A"
+		(at 183.8706 109.093 0)
+		(layer "F.SilkS" knockout)
+		(uuid "7d6a1759-2e25-487f-bd2d-0aece3fe0529")
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "PainfulDiodes BeanPort\n"
+		(at 149.987 109.2962 0)
+		(layer "F.SilkS")
+		(uuid "b5ee4183-aa6a-423b-aa29-cb9f30c0d55a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 166.9542 68.3768)
