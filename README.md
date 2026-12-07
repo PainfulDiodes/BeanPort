@@ -4,6 +4,18 @@ Raspberry Pi Pico firmware providing a USB bridge for retrocomputers.
 
 See also: [PainfulDiodes Blog: BeanPort](https://painfuldiodes.wordpress.com/category/beanport/)
 
+## Status
+
+- [x] Research and design
+- [x] Breadboarding - firmware tested on a 10MHz Z80 bus and a 65C02 bus, with a non-wireless RP2040 Pico
+- [x] Prototype PCB layout - a piggyback board for [Bean65](https://github.com/PainfulDiodes/bean65)'s VIA connectors
+- [ ] Prototype PCB fabrication and assembly
+- [ ] PCB prototype testing
+
+The firmware is tested on breadboard. The schematic and PCB layout in `kicad/` haven't been built or tested yet - treat them as an untested first revision.
+
+## Introduction 
+
 Most homebrew retrocomputing designs provide a UART interface and use an FTDI UART-to-USB adapter to connect to a modern host computer. This means dealing with baud rates, and either fixing the CPU clock to a UART-friendly rate, or having a separate clock for the UART.
 
 BeanPort provides an alternative solution: using a Pico, with its own USB interface, to replace the UART and FTDI adapter on the retro target.
