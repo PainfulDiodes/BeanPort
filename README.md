@@ -14,7 +14,7 @@ See also: [PainfulDiodes Blog: BeanPort](https://painfuldiodes.wordpress.com/cat
 
 The firmware is tested on breadboard. The schematic and PCB layout in `kicad/` haven't been built or tested yet - treat them as an untested first revision.
 
-## Introduction 
+## Introduction
 
 Most homebrew retrocomputing designs provide a UART interface and use an FTDI UART-to-USB adapter to connect to a modern host computer. This means dealing with baud rates, and either fixing the CPU clock to a UART-friendly rate, or having a separate clock for the UART.
 
