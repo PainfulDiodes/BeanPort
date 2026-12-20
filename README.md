@@ -4,15 +4,17 @@ Raspberry Pi Pico firmware providing a USB bridge for retrocomputers.
 
 See also: [PainfulDiodes Blog: BeanPort](https://painfuldiodes.wordpress.com/category/beanport/)
 
+*Thank you to those helpful folks at [PCBWay](https://pcbway.com) who sponsored this build and provided the PCBs*
+
 ## Status
 
 - [x] Research and design
 - [x] Breadboarding - firmware tested on a 10MHz Z80 bus and a 65C02 bus, with a non-wireless RP2040 Pico
-- [x] Prototype PCB layout - a piggyback board for [Bean65](https://github.com/PainfulDiodes/bean65)'s VIA connectors
-- [ ] Prototype PCB fabrication and assembly
-- [ ] PCB prototype testing
+- [x] Prototype PCB layout - a piggyback board for [Bean65](https://github.com/PainfulDiodes/Bean65)'s VIA connectors
+- [x] Prototype PCB fabrication and assembly
+- [ ] PCB prototype testing - in progress
 
-The firmware is tested on breadboard. The schematic and PCB layout in `kicad/` haven't been built or tested yet - treat them as an untested first revision.
+The revision A PCB is assembled and being tested.
 
 ## Introduction
 
@@ -58,13 +60,16 @@ The figures above are estimated from the PIO cycle counts, and don't include lev
 Tests succeeded with:
 
 - 10MHz Z80 - as a port-addressed device (IORQ#)
-- 65C02 at up to 2.67MHz with a symmetrical clock - as a memory-mapped device, with EN# gated on PHI2
+- 65C02 at up to 2.67MHz with a symmetrical clock - as a memory-mapped device on the breadboard, with EN# gated on PHI2
+- Bean65 - on the PCB, behind its W65C22N VIA, with EN#, RS and R/W# driven by software
 
 ## Hardware
 
 BeanPort should work with all current Raspberry Pi Pico variants: Pico (RP2040) and Pico 2 (RP2350), and wireless (`W`) versions. To date, it has only been tested with a non-wireless RP2040.
 
-The following example schematic shows the designations of the Pico pins, and has 3.3V level shifters whose outputs are in spec for TTL-level inputs - 74HCT/LS logic, the W65C22N VIA and the Z80 - but I think not CMOS-level inputs such as 74HC logic. The connectors indicate how I intend to connect the BeanPort to my [Bean65](https://github.com/PainfulDiodes/bean65) board which has a W65C22N VIA "slow bus" - using the same connector layout as [Garth Wilson's 6502 design](https://wilsonminesco.com/6502primer/potpourri.html):
+The schematic shows the designations of the Pico pins. Its 3.3V level shifters (SN74LVC245A) give about 3.1V out, which is in spec for TTL-level inputs - 74HCT/LS logic but not for CMOS-level inputs such as 74HC logic.
+
+The board plugs into the two VIA Interface headers of my [Bean65](https://github.com/PainfulDiodes/Bean65) board, whose W65C22N VIA drives a "slow bus". The headers use the same layout as [Garth Wilson's 6502 design](https://wilsonminesco.com/6502primer/potpourri.html):
 
 ![Schematic](./images/beanport_schematic.png)
 
@@ -75,6 +80,10 @@ Breadboard prototype connected to a Z80 bus, with the addition of a '138 for por
 ![Prototype](./images/beanport_z80_bus.jpg)
 
 ![kicad/beanport.png](./kicad/beanport.png)
+
+### Power
+
+BeanPort can power its target from USB: jumper JP1 connects the Pico's VBUS to the +5V pins of both VIA headers, so Bean65 and BeanPort need only one cable. Remove JP1 whenever the target has another supply, such as BeanBoard's, or that supply would feed back through VBUS into the host's USB port.
 
 ## Building and flashing
 
@@ -91,6 +100,6 @@ MIT — see [LICENSE](LICENSE).
 ## Links
 
 - [BeanZee](https://github.com/PainfulDiodes/BeanZee)
-- [Bean65](https://github.com/PainfulDiodes/bean65)
+- [Bean65](https://github.com/PainfulDiodes/Bean65)
 - [BeanBoard](https://github.com/PainfulDiodes/BeanBoard)
 - [PainfulDiodes Blog: BeanPort](https://painfuldiodes.wordpress.com/category/beanport/)
