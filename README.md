@@ -1,5 +1,7 @@
 # BeanPort
 
+![BeanPort revision A PCB, assembled, with a Raspberry Pi Pico](./images/beanport_pcb.jpg)
+
 Raspberry Pi Pico firmware providing a USB bridge for retrocomputers.
 
 See also: [PainfulDiodes Blog: BeanPort](https://painfuldiodes.wordpress.com/category/beanport/)
@@ -74,6 +76,14 @@ The board plugs into the two VIA Interface headers of my [Bean65](https://github
 ![Schematic](./images/beanport_schematic.png)
 
 [kicad/beanport.pdf](kicad/beanport.pdf)
+
+The revision A board, bare:
+
+![BeanPort revision A PCB, bare](./images/beanport_pcb_bare.jpg)
+
+Plugged into Bean65's VIA Interface headers:
+
+![BeanPort plugged into Bean65](./images/beanport_on_bean65.jpg)
 
 Breadboard prototype connected to a Z80 bus, with the addition of a '138 for port address decoding:
 
