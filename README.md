@@ -63,7 +63,7 @@ Tests succeeded with:
 
 - 10MHz Z80 - as a port-addressed device (IORQ#)
 - 65C02 at up to 2.67MHz with a symmetrical clock - as a memory-mapped device on the breadboard, with EN# gated on PHI2
-- Bean65 - on the PCB, behind its W65C22N VIA, with EN#, RS and R/W# driven by software
+- Bean65 at 2MHz - on the PCB, behind its W65C22N VIA, with EN#, RS and R/W# driven by software
 
 ## Hardware
 
