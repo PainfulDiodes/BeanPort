@@ -2,7 +2,7 @@
 
 ![BeanPort revision A PCB, assembled, with a Raspberry Pi Pico](./images/beanport_pcb.jpg)
 
-Raspberry Pi Pico firmware providing a USB bridge for retrocomputers.
+Raspberry Pi Pico firmware, and a board to carry it, providing a USB bridge for retrocomputers.
 
 See also: [PainfulDiodes Blog: BeanPort](https://painfuldiodes.wordpress.com/category/beanport/)
 
@@ -77,6 +77,10 @@ The board plugs into the two VIA Interface headers of my [Bean65](https://github
 
 [kicad/beanport.pdf](kicad/beanport.pdf)
 
+KiCad 3D render of the revision A board:
+
+![BeanPort revision A PCB, KiCad 3D render](./kicad/beanport.png)
+
 The revision A board, bare:
 
 ![BeanPort revision A PCB, bare](./images/beanport_pcb_bare.jpg)
@@ -85,21 +89,25 @@ Plugged into Bean65's VIA Interface headers:
 
 ![BeanPort plugged into Bean65](./images/beanport_on_bean65.jpg)
 
-Breadboard prototype connected to a Z80 bus, with the addition of a '138 for port address decoding:
+Breadboard prototype connected to a Z80 bus, with the addition of a '138 for port address decoding. Its firmware is on the [v1-breadboard](https://github.com/PainfulDiodes/BeanPort/tree/v1-breadboard) branch, and its schematics are in [breadboard_kicad/](breadboard_kicad/):
 
 ![Prototype](./images/beanport_z80_bus.jpg)
 
-![kicad/beanport.png](./kicad/beanport.png)
-
 ### Power
 
-BeanPort can power its target from USB: jumper JP1 connects the Pico's VBUS to the +5V pins of both VIA headers, so Bean65 and BeanPort need only one cable. Remove JP1 whenever the target has another supply, such as BeanBoard's, or that supply would feed back through VBUS into the host's USB port.
+BeanPort can power its target from USB: a jumper connects the Pico's VBUS to the +5V pins of both VIA headers, so Bean65 and BeanPort need only one cable. Remove the jumper whenever the target has another supply, such as BeanBoard's, or that supply would feed back through VBUS into the host's USB port.
 
 ## Building and flashing
 
 The repo's uf2 files can be transferred to Pico with standard BOOTSEL. Binary location: `build/<target>/bin/beanport.uf2`
 
-Firmware can be built from source — see Pico documentation for build toolchain / process.
+Firmware can be built from source — see Pico documentation for the toolchain. After cloning, `./scripts/init-submodules.sh` pulls the Pico SDK, then:
+
+```sh
+./scripts/build.sh [board]     # board defaults to pico; also pico_w, pico2, pico2_w
+./scripts/deploy.sh [board]    # load with picotool
+./scripts/clean.sh [board]
+```
 
 Each board gets its own build directory, e.g. `build/pico2_w/`
 
