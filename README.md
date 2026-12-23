@@ -77,10 +77,6 @@ The board plugs into the two VIA Interface headers of my [Bean65](https://github
 
 [kicad/beanport.pdf](kicad/beanport.pdf)
 
-KiCad 3D render of the revision A board:
-
-![BeanPort revision A PCB, KiCad 3D render](./kicad/beanport.png)
-
 The revision A board, bare:
 
 ![BeanPort revision A PCB, bare](./images/beanport_pcb_bare.jpg)
