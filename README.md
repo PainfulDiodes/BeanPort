@@ -11,7 +11,7 @@ See also: [PainfulDiodes Blog: BeanPort](https://painfuldiodes.wordpress.com/cat
 ## Status
 
 - [x] Research and design
-- [x] Breadboarding - firmware tested on a 10MHz Z80 bus and a 65C02 bus, with a non-wireless RP2040 Pico
+- [x] Breadboarding - the prototype is on the [`v1-breadboard`](https://github.com/PainfulDiodes/BeanPort/tree/v1-breadboard) branch
 - [x] Prototype PCB layout - a piggyback board for [Bean65](https://github.com/PainfulDiodes/Bean65)'s VIA connectors
 - [x] Prototype PCB fabrication and assembly
 - [ ] PCB prototype testing - in progress
@@ -88,10 +88,6 @@ The revision A board, bare:
 Plugged into Bean65's VIA Interface headers:
 
 ![BeanPort plugged into Bean65](./images/beanport_on_bean65.jpg)
-
-Breadboard prototype connected to a Z80 bus, with the addition of a '138 for port address decoding. Its firmware is on the [v1-breadboard](https://github.com/PainfulDiodes/BeanPort/tree/v1-breadboard) branch, and its schematics are in [breadboard_kicad/](breadboard_kicad/):
-
-![Prototype](./images/beanport_z80_bus.jpg)
 
 ### Power
 
