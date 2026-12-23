@@ -1,4 +1,4 @@
-# BeanPort
+# BeanPort - Breadboard Prototype
 
 Raspberry Pi Pico firmware providing a USB bridge for retrocomputers.
 
@@ -20,7 +20,9 @@ Bytes flow transparently with buffering in both directions, so you can run a vir
 
 ## Status
 
-Tested with a Z80 homebrew target system and a macOS host with `screen` serial terminal emulator.
+Breadboarding complete. The firmware on this branch was tested on a Z80 bus, as a port-addressed device, and on a 65C02 bus, memory-mapped on the [Bean65](https://github.com/PainfulDiodes/Bean65) breadboard, with a macOS host running the `screen` serial terminal emulator.
+
+The 6502-style R/W# breadboard (`kicad_65c02_2026-11-19/`) goes with later firmware, on `main`, where BeanPort continues as a PCB.
 
 ## Target Interface
 
@@ -43,11 +45,13 @@ Example schematic:
 
 ![Schematic](./images/beanport_schematic.png)
 
-[kicad/beanport.pdf](kicad/beanport.pdf)
+[kicad_z80/beanport.pdf](kicad_z80/beanport.pdf)
 
 Breadboard prototype:
 
 ![Prototype](./images/beanport_z80_bus.jpg)
+
+Later breadboard schematics have BeanPort memory-mapped on the [Bean65](https://github.com/PainfulDiodes/Bean65) breadboard's 65C02 bus: [kicad_65c02_2026-10-14/](kicad_65c02_2026-10-14/) with R#/W, as on the Z80 bus, and [kicad_65c02_2026-11-19/](kicad_65c02_2026-11-19/) with 6502-style R/W#.
 
 ## Building and flashing
 
